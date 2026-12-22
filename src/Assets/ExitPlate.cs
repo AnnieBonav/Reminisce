@@ -9,7 +9,7 @@ public class ExitPlate : MonoBehaviour
 
     private void Awake()
     {
-        if(_levelToGo == null)
+        if(string.IsNullOrEmpty(_levelToGo))
         {
             _levelToGo = "MainMenu";
         }
