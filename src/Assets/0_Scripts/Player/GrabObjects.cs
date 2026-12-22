@@ -78,5 +78,6 @@ public class GrabObjects : MonoBehaviour
     private void OnTriggerExit(Collider other)
     {
         _isCollidingGrabbable = false;
+        _changeLevelSelected = false;
     }
 }

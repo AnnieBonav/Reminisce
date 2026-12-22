@@ -170,7 +170,6 @@ public class CharacterController : MonoBehaviour
     void HandleGrounding()
     {
         _isGrounded = Physics.CheckSphere(_groundCheck.position, _groundRadius, _whatIsGround);
-        print("Is gorunded: " + _isGrounded);
     }
 
     public void OnJump(InputValue value)
